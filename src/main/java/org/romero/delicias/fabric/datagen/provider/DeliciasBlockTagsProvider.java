@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.BlockTags;
+import org.romero.delicias.common.reg.DeliciasBlockTags;
 import org.romero.delicias.common.reg.ids.DeliciasBlockItemIds;
 import vectorwing.farmersdelight.common.tag.ModTags;
 
@@ -18,6 +19,9 @@ public final class DeliciasBlockTagsProvider extends FabricTagProvider.BlockTagP
 
     @Override
     protected void addTags(HolderLookup.Provider wrapperLookup) {
+        tag(DeliciasBlockTags.GRAPES)
+                .add(DeliciasBlockItemIds.RED_GRAPES.block())
+                .add(DeliciasBlockItemIds.WHITE_GRAPES.block());
         tag(BlockTags.CROPS)
                 .add(DeliciasBlockItemIds.GARLIC_CROP.block());
         tag(BlockTags.MAINTAINS_FARMLAND)

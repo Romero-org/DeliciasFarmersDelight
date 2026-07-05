@@ -9,6 +9,7 @@ public final class DeliciasFoodProperties {
 
     private DeliciasFoodProperties() {}
 
+    public static final FoodProperties GRAPES = new FoodProperties.Builder().nutrition(3).saturationModifier(0.1F).fast().build();
     public static final FoodProperties GARLIC = new FoodProperties.Builder().nutrition(1).saturationModifier(0.3F).build();
     public static final FoodProperties OLIVES = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
     public static final FoodProperties OIL_BOTTLE = new FoodProperties.Builder().alwaysEdible().nutrition(6).saturationModifier(0.1F).build();

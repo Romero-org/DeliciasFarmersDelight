@@ -9,7 +9,7 @@ public final class DeliciasBlockTags {
 
     private DeliciasBlockTags() {}
 
-    public static final TagKey<Block> TEST = create("test");
+    public static final TagKey<Block> GRAPES = create("grapes");
 
     private static TagKey<Block> create(String name) {
         return TagKey.create(Registries.BLOCK, DeliciasFD.id(name));

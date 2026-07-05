@@ -21,6 +21,8 @@ public final class DeliciasCreativeModeTabs {
 
     public static void init() {
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, DeliciasCreativeModeTabIds.DELICIAS_FD, creativeModeTabBuilder().title(Component.translatable("itemGroup.delicias_farmersdelight.delicias_fd")).icon(() -> new ItemStack(DeliciasItems.OIL_BOTTLE)).displayItems(((itemDisplayParameters, output) -> {
+            output.accept(DeliciasItems.RED_GRAPES);
+            output.accept(DeliciasItems.WHITE_GRAPES);
             output.accept(DeliciasItems.WILD_GARLIC);
             output.accept(DeliciasItems.GARLIC);
             output.accept(DeliciasItems.OLIVES);

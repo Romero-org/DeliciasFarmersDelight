@@ -9,6 +9,8 @@ import org.romero.delicias.DeliciasFD;
 
 public class DeliciasItemTags {
 
+    public static final TagKey<Item> GRAPES = create("grapes");
+
     private static TagKey<Item> create(String name) {
         return TagKey.create(Registries.ITEM, DeliciasFD.id(name));
     }

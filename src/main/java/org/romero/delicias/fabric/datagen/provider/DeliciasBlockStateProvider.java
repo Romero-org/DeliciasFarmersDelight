@@ -56,6 +56,8 @@ public final class DeliciasBlockStateProvider extends FabricModelProvider {
         itemModelGenerator.generateFlatItem(DeliciasItems.GRAPE_JUICE, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(DeliciasItems.SANGRIA, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(DeliciasItems.GRAPE_JAM, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(DeliciasItems.RED_GRAPES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(DeliciasItems.WHITE_GRAPES, ModelTemplates.FLAT_ITEM);
     }
 
     private static void generateLonelyFlowerPot(BlockModelGenerators blockStateModelGenerator, Block block, ResourceLocation textureId) {

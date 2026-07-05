@@ -9,6 +9,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import org.romero.delicias.common.block.GarlicBlock;
+import org.romero.delicias.common.block.GrapeVineBlock;
 import org.romero.delicias.common.reg.ids.DeliciasBlockIds;
 import org.romero.delicias.common.reg.ids.DeliciasBlockItemIds;
 import org.romero.delicias.common.util.BlockItemId;
@@ -19,6 +20,12 @@ import java.util.function.Function;
 public final class DeliciasBlocks {
 
     private DeliciasBlocks() {}
+
+    public static final Block RED_GRAPE_VINE = register(DeliciasBlockItemIds.RED_GRAPES,
+            (props) -> new GrapeVineBlock(props, DeliciasBlockItemIds.RED_GRAPES.item()), BlockBehaviour.Properties.ofFullCopy(Blocks.VINE));
+
+    public static final Block WHITE_GRAPE_VINE = register(DeliciasBlockItemIds.WHITE_GRAPES,
+            (props) -> new GrapeVineBlock(props, DeliciasBlockItemIds.WHITE_GRAPES.item()), BlockBehaviour.Properties.ofFullCopy(Blocks.VINE));
 
     public static final Block WILD_GARLIC = register(DeliciasBlockItemIds.WILD_GARLIC,
             (props) -> new WildCropBlock(MobEffects.SLOW_FALLING, 30, props), BlockBehaviour.Properties.ofFullCopy(Blocks.TALL_GRASS));

@@ -5,7 +5,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import org.romero.delicias.common.reg.ids.DeliciasBlockItemIds;
 import org.romero.delicias.common.reg.ids.DeliciasItemIds;
@@ -21,6 +20,10 @@ import java.util.function.UnaryOperator;
 public final class DeliciasItems {
 
     private DeliciasItems() {}
+
+    public static Item RED_GRAPES = registerItem(DeliciasBlockItemIds.RED_GRAPES, createBlockItemWithCustomItemName(DeliciasBlocks.RED_GRAPE_VINE), ModItems.foodItem(DeliciasFoodProperties.GRAPES));
+
+    public static Item WHITE_GRAPES = registerItem(DeliciasBlockItemIds.WHITE_GRAPES, createBlockItemWithCustomItemName(DeliciasBlocks.WHITE_GRAPE_VINE), ModItems.foodItem(DeliciasFoodProperties.GRAPES));
 
     public static Item WILD_GARLIC = registerBlock(DeliciasBlockItemIds.WILD_GARLIC, DeliciasBlocks.WILD_GARLIC);
 
