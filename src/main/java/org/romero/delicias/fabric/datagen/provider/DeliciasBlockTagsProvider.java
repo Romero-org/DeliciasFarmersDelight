@@ -10,9 +10,9 @@ import vectorwing.farmersdelight.common.tag.ModTags;
 
 import java.util.concurrent.CompletableFuture;
 
-public final class DeliciasBlockTags extends FabricTagProvider.BlockTagProvider {
+public final class DeliciasBlockTagsProvider extends FabricTagProvider.BlockTagProvider {
 
-    public DeliciasBlockTags(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
+    public DeliciasBlockTagsProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
         super(output, registriesFuture);
     }
 

@@ -4,7 +4,8 @@ package org.romero.delicias.fabric.datagen;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import org.romero.delicias.fabric.datagen.provider.DeliciasBlockStateProvider;
-import org.romero.delicias.fabric.datagen.provider.DeliciasBlockTags;
+import org.romero.delicias.fabric.datagen.provider.DeliciasBlockTagsProvider;
+import org.romero.delicias.fabric.datagen.provider.DeliciasItemTagsProvider;
 
 public class FabricDataGeneratorEntrypoint implements DataGeneratorEntrypoint {
 
@@ -13,7 +14,8 @@ public class FabricDataGeneratorEntrypoint implements DataGeneratorEntrypoint {
         final FabricDataGenerator.Pack pack = generator.createPack();
 
         pack.addProvider(DeliciasBlockStateProvider::new);
-        pack.addProvider(DeliciasBlockTags::new);
+        pack.addProvider(DeliciasBlockTagsProvider::new);
+        pack.addProvider(DeliciasItemTagsProvider::new);
     }
 
 }

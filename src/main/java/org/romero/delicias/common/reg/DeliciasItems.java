@@ -10,6 +10,7 @@ import net.minecraft.world.level.block.Block;
 import org.romero.delicias.common.reg.ids.DeliciasBlockItemIds;
 import org.romero.delicias.common.reg.ids.DeliciasItemIds;
 import org.romero.delicias.common.util.BlockItemId;
+import vectorwing.farmersdelight.common.item.ConsumableItem;
 import vectorwing.farmersdelight.common.item.DrinkableItem;
 import vectorwing.farmersdelight.common.registry.ModItems;
 
@@ -27,7 +28,7 @@ public final class DeliciasItems {
 
     public static Item OLIVES = registerItem(DeliciasItemIds.OLIVES, ModItems.foodItem(DeliciasFoodProperties.OLIVES));
 
-    public static Item OIL_BOTTLE = registerItem(DeliciasItemIds.OIL_BOTTLE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.OIL_BOTTLE).craftRemainder(Items.GLASS_BOTTLE).stacksTo(16));
+    public static Item OIL_BOTTLE = registerItem(DeliciasItemIds.OIL_BOTTLE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.OIL_BOTTLE));
 
     public static Item CALAMARI = registerItem(DeliciasItemIds.CALAMARI, ModItems.foodItem(DeliciasFoodProperties.CALAMARI));
 
@@ -37,7 +38,7 @@ public final class DeliciasItems {
 
     public static Item GARLIC_BREAD = registerItem(DeliciasItemIds.GARLIC_BREAD, ModItems.foodItem(DeliciasFoodProperties.GARLIC_BREAD));
 
-    public static Item ALIOLI = registerItem(DeliciasItemIds.ALIOLI, ModItems.foodItem(DeliciasFoodProperties.ALIOLI));
+    public static Item ALIOLI = registerItem(DeliciasItemIds.ALIOLI, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.ALIOLI));
 
     public static Item CHORIZO = registerItem(DeliciasItemIds.CHORIZO, ModItems.foodItem(DeliciasFoodProperties.CHORIZO));
 
@@ -55,21 +56,23 @@ public final class DeliciasItems {
 
     public static Item CHORIZO_TORTILLA_SLICE = registerItem(DeliciasItemIds.CHORIZO_TORTILLA_SLICE, ModItems.foodItem(DeliciasFoodProperties.CHORIZO_TORTILLA_SLICE));
 
-    public static Item CHIPIRONES = registerItem(DeliciasItemIds.CHIPIRONES, ModItems.foodItem(DeliciasFoodProperties.CHIPIRONES));
+    public static Item CHIPIRONES = registerItem(DeliciasItemIds.CHIPIRONES, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.CHIPIRONES));
 
-    public static Item FIDEUA = registerItem(DeliciasItemIds.FIDEUA, ModItems.foodItem(DeliciasFoodProperties.FIDEUA));
+    public static Item FIDEUA = registerItem(DeliciasItemIds.FIDEUA, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.FIDEUA));
 
-    public static Item BLACK_RICE = registerItem(DeliciasItemIds.BLACK_RICE, ModItems.foodItem(DeliciasFoodProperties.BLACK_RICE));
+    public static Item BLACK_RICE = registerItem(DeliciasItemIds.BLACK_RICE, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.BLACK_RICE));
 
-    public static Item GAZPACHO = registerItem(DeliciasItemIds.GAZPACHO, ModItems.foodItem(DeliciasFoodProperties.GAZPACHO));
+    public static Item GAZPACHO = registerItem(DeliciasItemIds.GAZPACHO, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.GAZPACHO));
 
-    public static Item PAELLA = registerItem(DeliciasItemIds.PAELLA, ModItems.foodItem(DeliciasFoodProperties.PAELLA));
+    // there's big paella and small paella, need to separate them later
+    public static Item PAELLA = registerItem(DeliciasItemIds.PAELLA, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.PAELLA));
 
-    public static Item BRAVA_POTATOES = registerItem(DeliciasItemIds.BRAVA_POTATOES, ModItems.foodItem(DeliciasFoodProperties.BRAVA_POTATOES));
+    // these should be placed and not like eaten with bowl
+    public static Item BRAVA_POTATOES = registerItem(DeliciasItemIds.BRAVA_POTATOES, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.BRAVA_POTATOES));
 
-    public static Item GRAPE_JUICE = registerItem(DeliciasItemIds.GRAPE_JUICE, (props) -> new DrinkableItem(props, true, false), ModItems.foodItem(DeliciasFoodProperties.GRAPE_JUICE));
+    public static Item GRAPE_JUICE = registerItem(DeliciasItemIds.GRAPE_JUICE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.GRAPE_JUICE));
 
-    public static Item SANGRIA = registerItem(DeliciasItemIds.SANGRIA, (props) -> new DrinkableItem(props, true, false), ModItems.foodItem(DeliciasFoodProperties.SANGRIA));
+    public static Item SANGRIA = registerItem(DeliciasItemIds.SANGRIA, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.SANGRIA));
 
     public static Item GRAPE_JAM = registerItem(DeliciasItemIds.GRAPE_JAM, ModItems.foodItem(DeliciasFoodProperties.GRAPE_JAM));
 
