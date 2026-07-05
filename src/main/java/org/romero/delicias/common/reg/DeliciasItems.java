@@ -18,71 +18,71 @@ import java.util.function.Function;
 import java.util.function.UnaryOperator;
 
 public final class DeliciasItems {
+    
+    public static final Item RED_GRAPES = registerItem(DeliciasBlockItemIds.RED_GRAPES, createBlockItemWithCustomItemName(DeliciasBlocks.RED_GRAPE_VINE), ModItems.foodItem(DeliciasFoodProperties.GRAPES));
 
-    private DeliciasItems() {}
+    public static final Item WHITE_GRAPES = registerItem(DeliciasBlockItemIds.WHITE_GRAPES, createBlockItemWithCustomItemName(DeliciasBlocks.WHITE_GRAPE_VINE), ModItems.foodItem(DeliciasFoodProperties.GRAPES));
 
-    public static Item RED_GRAPES = registerItem(DeliciasBlockItemIds.RED_GRAPES, createBlockItemWithCustomItemName(DeliciasBlocks.RED_GRAPE_VINE), ModItems.foodItem(DeliciasFoodProperties.GRAPES));
+    public static final Item WILD_GARLIC = registerBlock(DeliciasBlockItemIds.WILD_GARLIC, DeliciasBlocks.WILD_GARLIC);
 
-    public static Item WHITE_GRAPES = registerItem(DeliciasBlockItemIds.WHITE_GRAPES, createBlockItemWithCustomItemName(DeliciasBlocks.WHITE_GRAPE_VINE), ModItems.foodItem(DeliciasFoodProperties.GRAPES));
+    public static final Item GARLIC = registerItem(DeliciasBlockItemIds.GARLIC_CROP, createBlockItemWithCustomItemName(DeliciasBlocks.GARLIC), ModItems.foodItem(DeliciasFoodProperties.GARLIC));
 
-    public static Item WILD_GARLIC = registerBlock(DeliciasBlockItemIds.WILD_GARLIC, DeliciasBlocks.WILD_GARLIC);
+    public static final Item OLIVES = registerItem(DeliciasItemIds.OLIVES, ModItems.foodItem(DeliciasFoodProperties.OLIVES));
 
-    public static Item GARLIC = registerItem(DeliciasBlockItemIds.GARLIC_CROP, createBlockItemWithCustomItemName(DeliciasBlocks.GARLIC), ModItems.foodItem(DeliciasFoodProperties.GARLIC));
+    public static final Item OIL_BOTTLE = registerItem(DeliciasItemIds.OIL_BOTTLE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.OIL_BOTTLE));
 
-    public static Item OLIVES = registerItem(DeliciasItemIds.OLIVES, ModItems.foodItem(DeliciasFoodProperties.OLIVES));
+    public static final Item CALAMARI = registerItem(DeliciasItemIds.CALAMARI, ModItems.foodItem(DeliciasFoodProperties.CALAMARI));
 
-    public static Item OIL_BOTTLE = registerItem(DeliciasItemIds.OIL_BOTTLE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.OIL_BOTTLE));
+    public static final Item RAISINS = registerItem(DeliciasItemIds.RAISINS, ModItems.foodItem(DeliciasFoodProperties.RAISINS));
 
-    public static Item CALAMARI = registerItem(DeliciasItemIds.CALAMARI, ModItems.foodItem(DeliciasFoodProperties.CALAMARI));
+    public static final Item RAISIN_BREAD = registerItem(DeliciasItemIds.RAISIN_BREAD, ModItems.foodItem(DeliciasFoodProperties.RAISIN_BREAD));
 
-    public static Item RAISINS = registerItem(DeliciasItemIds.RAISINS, ModItems.foodItem(DeliciasFoodProperties.RAISINS));
+    public static final Item GARLIC_BREAD = registerItem(DeliciasItemIds.GARLIC_BREAD, ModItems.foodItem(DeliciasFoodProperties.GARLIC_BREAD));
 
-    public static Item RAISIN_BREAD = registerItem(DeliciasItemIds.RAISIN_BREAD, ModItems.foodItem(DeliciasFoodProperties.RAISIN_BREAD));
+    public static final Item ALIOLI = registerItem(DeliciasItemIds.ALIOLI, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.ALIOLI));
 
-    public static Item GARLIC_BREAD = registerItem(DeliciasItemIds.GARLIC_BREAD, ModItems.foodItem(DeliciasFoodProperties.GARLIC_BREAD));
+    public static final Item CHORIZO = registerItem(DeliciasItemIds.CHORIZO, ModItems.foodItem(DeliciasFoodProperties.CHORIZO));
 
-    public static Item ALIOLI = registerItem(DeliciasItemIds.ALIOLI, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.ALIOLI));
+    public static final Item MORCILLA = registerItem(DeliciasItemIds.MORCILLA, ModItems.foodItem(DeliciasFoodProperties.MORCILLA));
 
-    public static Item CHORIZO = registerItem(DeliciasItemIds.CHORIZO, ModItems.foodItem(DeliciasFoodProperties.CHORIZO));
-
-    public static Item MORCILLA = registerItem(DeliciasItemIds.MORCILLA, ModItems.foodItem(DeliciasFoodProperties.MORCILLA));
-
-    public static Item CROQUETTE = registerItem(DeliciasItemIds.CROQUETTE, ModItems.foodItem(DeliciasFoodProperties.CROQUETTES));
+    public static final Item CROQUETTE = registerItem(DeliciasItemIds.CROQUETTE, ModItems.foodItem(DeliciasFoodProperties.CROQUETTES));
 
     //Placeable
-    public static Item POTATO_TORTILLA = registerItem(DeliciasItemIds.POTATO_TORTILLA);
+    public static final Item POTATO_TORTILLA = registerItem(DeliciasItemIds.POTATO_TORTILLA);
 
-    public static Item POTATO_TORTILLA_SLICE = registerItem(DeliciasItemIds.POTATO_TORTILLA_SLICE, ModItems.foodItem(DeliciasFoodProperties.POTATO_TORTILLA_SLICE));
+    public static final Item POTATO_TORTILLA_SLICE = registerItem(DeliciasItemIds.POTATO_TORTILLA_SLICE, ModItems.foodItem(DeliciasFoodProperties.POTATO_TORTILLA_SLICE));
 
     //Placeable
-    public static Item CHORIZO_TORTILLA = registerItem(DeliciasItemIds.CHORIZO_TORTILLA);
+    public static final Item CHORIZO_TORTILLA = registerItem(DeliciasItemIds.CHORIZO_TORTILLA);
 
-    public static Item CHORIZO_TORTILLA_SLICE = registerItem(DeliciasItemIds.CHORIZO_TORTILLA_SLICE, ModItems.foodItem(DeliciasFoodProperties.CHORIZO_TORTILLA_SLICE));
+    public static final Item CHORIZO_TORTILLA_SLICE = registerItem(DeliciasItemIds.CHORIZO_TORTILLA_SLICE, ModItems.foodItem(DeliciasFoodProperties.CHORIZO_TORTILLA_SLICE));
 
-    public static Item CHIPIRONES = registerItem(DeliciasItemIds.CHIPIRONES, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.CHIPIRONES));
+    public static final Item CHIPIRONES = registerItem(DeliciasItemIds.CHIPIRONES, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.CHIPIRONES));
 
-    public static Item FIDEUA = registerItem(DeliciasItemIds.FIDEUA, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.FIDEUA));
+    public static final Item FIDEUA = registerItem(DeliciasItemIds.FIDEUA, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.FIDEUA));
 
-    public static Item BLACK_RICE = registerItem(DeliciasItemIds.BLACK_RICE, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.BLACK_RICE));
+    public static final Item BLACK_RICE = registerItem(DeliciasItemIds.BLACK_RICE, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.BLACK_RICE));
 
-    public static Item GAZPACHO = registerItem(DeliciasItemIds.GAZPACHO, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.GAZPACHO));
+    public static final Item GAZPACHO = registerItem(DeliciasItemIds.GAZPACHO, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.GAZPACHO));
 
     // there's big paella and small paella, need to separate them later
-    public static Item PAELLA = registerItem(DeliciasItemIds.PAELLA, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.PAELLA));
+    public static final Item PAELLA = registerItem(DeliciasItemIds.PAELLA, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.PAELLA));
 
     // these should be placed and not like eaten with bowl
-    public static Item BRAVA_POTATOES = registerItem(DeliciasItemIds.BRAVA_POTATOES, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.BRAVA_POTATOES));
+    public static final Item BRAVA_POTATOES = registerItem(DeliciasItemIds.BRAVA_POTATOES, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.BRAVA_POTATOES));
 
-    public static Item GRAPE_JUICE = registerItem(DeliciasItemIds.GRAPE_JUICE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.GRAPE_JUICE));
+    public static final Item GRAPE_JUICE = registerItem(DeliciasItemIds.GRAPE_JUICE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.GRAPE_JUICE));
 
-    public static Item SANGRIA = registerItem(DeliciasItemIds.SANGRIA, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.SANGRIA));
+    public static final Item SANGRIA = registerItem(DeliciasItemIds.SANGRIA, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.SANGRIA));
 
-    public static Item GRAPE_JAM = registerItem(DeliciasItemIds.GRAPE_JAM, ModItems.foodItem(DeliciasFoodProperties.GRAPE_JAM));
+    public static final Item GRAPE_JAM = registerItem(DeliciasItemIds.GRAPE_JAM, ModItems.foodItem(DeliciasFoodProperties.GRAPE_JAM));
 
-    public static Item ROSEMARY = registerBlock(DeliciasBlockItemIds.ROSEMARY, DeliciasBlocks.ROSEMARY);
+    public static final Item ROSEMARY = registerBlock(DeliciasBlockItemIds.ROSEMARY, DeliciasBlocks.ROSEMARY);
 
-    public static Item ROSE = registerBlock(DeliciasBlockItemIds.ROSE, DeliciasBlocks.ROSE);
+    public static final Item ROSE = registerBlock(DeliciasBlockItemIds.ROSE, DeliciasBlocks.ROSE);
 
+    private DeliciasItems() {}
+    
     private static Function<Item.Properties, Item> createBlockItemWithCustomItemName(final Block block) {
         return p -> new BlockItem(block, p);
     }
@@ -146,5 +146,6 @@ public final class DeliciasItems {
         return Registry.register(BuiltInRegistries.ITEM, id, item);
     }
 
-    public static void init() {}
+    public static final void init() {
+    }
 }

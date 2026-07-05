@@ -7,9 +7,9 @@ import org.romero.delicias.DeliciasFD;
 
 public final class DeliciasBlockTags {
 
-    private DeliciasBlockTags() {}
-
     public static final TagKey<Block> GRAPES = create("grapes");
+
+    private DeliciasBlockTags() {}
 
     private static TagKey<Block> create(String name) {
         return TagKey.create(Registries.BLOCK, DeliciasFD.id(name));

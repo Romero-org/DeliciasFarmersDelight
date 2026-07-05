@@ -19,8 +19,6 @@ import java.util.function.Function;
 
 public final class DeliciasBlocks {
 
-    private DeliciasBlocks() {}
-
     public static final Block RED_GRAPE_VINE = register(DeliciasBlockItemIds.RED_GRAPES,
             (props) -> new GrapeVineBlock(props, DeliciasBlockItemIds.RED_GRAPES.item()), BlockBehaviour.Properties.ofFullCopy(Blocks.VINE));
 
@@ -48,6 +46,8 @@ public final class DeliciasBlocks {
     public static final Block POTTED_ROSE = register(DeliciasBlockIds.POTTED_ROSE,
             (props) -> new FlowerPotBlock(ROSE, props), flowerPotProperties());
 
+    private DeliciasBlocks() {}
+
     private static BlockBehaviour.Properties flowerPotProperties() {
         return BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY);
     }
@@ -61,5 +61,6 @@ public final class DeliciasBlocks {
         return Registry.register(BuiltInRegistries.BLOCK, id, block);
     }
 
-    public static void init() {}
+    public static void init() {
+    }
 }
