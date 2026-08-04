@@ -16,7 +16,9 @@ public class DeliciasFDClient implements ClientModInitializer {
                 DeliciasBlocks.ROSEMARY,
                 DeliciasBlocks.POTTED_ROSEMARY,
                 DeliciasBlocks.ROSE,
-                DeliciasBlocks.POTTED_ROSE
+                DeliciasBlocks.POTTED_ROSE,
+                DeliciasBlocks.RED_GRAPE_VINE,
+                DeliciasBlocks.WHITE_GRAPE_VINE
         );
     }
 }

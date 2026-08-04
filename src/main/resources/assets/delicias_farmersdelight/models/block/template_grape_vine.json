@@ -1,0 +1,48 @@
+{
+	"format_version": "1.9.0",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "#wall"
+	},
+	"elements": [
+		{
+			"from": [0, 8, 0],
+			"to": [16, 16, 0],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [8, 16, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 8], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 8], "texture": "#plant"},
+				"south": {"uv": [0, 0, 16, 8], "texture": "#plant"},
+				"west": {"uv": [2, 0, 2, 8], "texture": "#plant"},
+				"up": {"uv": [0, 0, 16, 0], "rotation": 180, "texture": "#plant"},
+				"down": {"uv": [0, 2, 16, 2], "rotation": 180, "texture": "#plant"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 8, 0],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [8, 8, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 8], "texture": "#plant"},
+				"east": {"uv": [0, 0, 0, 8], "texture": "#plant"},
+				"south": {"uv": [0, 0, 16, 8], "texture": "#plant"},
+				"west": {"uv": [2, 0, 2, 8], "texture": "#plant"},
+				"up": {"uv": [0, 0, 16, 0], "rotation": 180, "texture": "#plant"},
+				"down": {"uv": [0, 2, 16, 2], "rotation": 180, "texture": "#plant"}
+			}
+		},
+		{
+			"from": [0, 0, 0.1],
+			"to": [16, 16, 0.1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [16, 0, 2]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#wall"},
+				"east": {"uv": [2, 0, 2, 16], "texture": "#wall"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#wall"},
+				"west": {"uv": [0, 0, 0, 16], "texture": "#wall"},
+				"up": {"uv": [0, 2, 16, 2], "rotation": 180, "texture": "#wall"},
+				"down": {"uv": [0, 0, 16, 0], "rotation": 180, "texture": "#wall"}
+			}
+		}
+	]
+}

@@ -1,0 +1,110 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine_no_fruit"
+      },
+      "when": {
+        "age": "0",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine"
+      },
+      "when": {
+        "age": "1",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine_no_fruit",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "age": "0",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "age": "1",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine_no_fruit",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "age": "0",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "age": "1",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine_no_fruit",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "age": "0",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "age": "1",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine_no_fruit",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "age": "0",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "delicias_farmersdelight:block/red_grape_vine",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "age": "1",
+        "up": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "delicias_farmersdelight:block/template_grape_vine",
+  "textures": {
+    "plant": "delicias_farmersdelight:block/grape_vine_branch_red",
+    "wall": "delicias_farmersdelight:block/grape_vine_red"
+  }
+}
