@@ -39,7 +39,7 @@ public final class DeliciasItems {
 
     public static final Item GARLIC_BREAD = registerItem(DeliciasItemIds.GARLIC_BREAD, ModItems.foodItem(DeliciasFoodProperties.GARLIC_BREAD));
 
-    public static final Item ALIOLI = registerItem(DeliciasItemIds.ALIOLI, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.ALIOLI));
+    public static final Item ALIOLI = registerItem(DeliciasItemIds.ALIOLI, DrinkableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.ALIOLI));
 
     public static final Item CHORIZO = registerItem(DeliciasItemIds.CHORIZO, ModItems.foodItem(DeliciasFoodProperties.CHORIZO));
 
@@ -63,7 +63,7 @@ public final class DeliciasItems {
 
     public static final Item BLACK_RICE = registerItem(DeliciasItemIds.BLACK_RICE, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.BLACK_RICE));
 
-    public static final Item GAZPACHO = registerItem(DeliciasItemIds.GAZPACHO, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.GAZPACHO));
+    public static final Item GAZPACHO = registerItem(DeliciasItemIds.GAZPACHO, DrinkableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.GAZPACHO));
 
     // there's big paella and small paella, need to separate them later
     public static final Item PAELLA = registerItem(DeliciasItemIds.PAELLA, ConsumableItem::new, ModItems.bowlFoodItem(DeliciasFoodProperties.PAELLA));
@@ -75,7 +75,7 @@ public final class DeliciasItems {
 
     public static final Item SANGRIA = registerItem(DeliciasItemIds.SANGRIA, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.SANGRIA));
 
-    public static final Item GRAPE_JAM = registerItem(DeliciasItemIds.GRAPE_JAM, ModItems.foodItem(DeliciasFoodProperties.GRAPE_JAM));
+    public static final Item GRAPE_JAM = registerItem(DeliciasItemIds.GRAPE_JAM, DrinkableItem::new, ModItems.foodItem(DeliciasFoodProperties.GRAPE_JAM));
 
     public static final Item ROSEMARY = registerBlock(DeliciasBlockItemIds.ROSEMARY, DeliciasBlocks.ROSEMARY);
 
