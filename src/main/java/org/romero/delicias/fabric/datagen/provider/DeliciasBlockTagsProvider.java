@@ -32,6 +32,9 @@ public final class DeliciasBlockTagsProvider extends FabricTagProvider.BlockTagP
                 .add(DeliciasBlockItemIds.ROSE.block());
         tag(ModTags.Blocks.WILD_CROPS)
                 .add(DeliciasBlockItemIds.WILD_GARLIC.block());
+        tag(BlockTags.CLIMBABLE)
+                .add(DeliciasBlockItemIds.RED_GRAPES.block())
+                .add(DeliciasBlockItemIds.WHITE_GRAPES.block());
     }
 }
 //?}
