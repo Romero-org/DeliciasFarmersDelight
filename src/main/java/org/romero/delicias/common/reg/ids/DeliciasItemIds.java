@@ -11,6 +11,8 @@ public final class DeliciasItemIds {
 
     public static final ResourceKey<Item> OIL_BOTTLE = create("oil_bottle");
 
+    public static final ResourceKey<Item> BLOOD_BOTTLE = create("blood_bottle");
+
     public static final ResourceKey<Item> CALAMARI = create("calamari");
 
     public static final ResourceKey<Item> RAISINS = create("raisins");

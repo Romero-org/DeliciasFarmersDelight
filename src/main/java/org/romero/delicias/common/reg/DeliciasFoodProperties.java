@@ -11,6 +11,7 @@ public final class DeliciasFoodProperties {
     public static final FoodProperties GARLIC = new FoodProperties.Builder().nutrition(1).saturationModifier(0.3F).build();
     public static final FoodProperties OLIVES = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
     public static final FoodProperties OIL_BOTTLE = new FoodProperties.Builder().alwaysEdible().nutrition(6).saturationModifier(0.1F).build();
+    public static final FoodProperties BLOOD_BOTTLE = new FoodProperties.Builder().alwaysEdible().nutrition(3).saturationModifier(0.1F).effect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 20), 1.0F).build();
     public static final FoodProperties CALAMARI = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
     public static final FoodProperties RAISINS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.1F).fast().build();
     public static final FoodProperties RAISIN_BREAD = new FoodProperties.Builder().nutrition(6).saturationModifier(0.2F).build();

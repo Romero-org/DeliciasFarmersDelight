@@ -55,6 +55,7 @@ public final class DeliciasBlockStateProvider extends FabricModelProvider {
     public void generateItemModels(ItemModelGenerators itemModelGenerator) {
         itemModelGenerator.generateFlatItem(DeliciasItems.OLIVES, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(DeliciasItems.OIL_BOTTLE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(DeliciasItems.BLOOD_BOTTLE, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(DeliciasItems.CALAMARI, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(DeliciasItems.RAISINS, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(DeliciasItems.RAISIN_BREAD, ModelTemplates.FLAT_ITEM);

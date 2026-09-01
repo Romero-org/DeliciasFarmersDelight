@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:garlic_bread"
+  }
+}

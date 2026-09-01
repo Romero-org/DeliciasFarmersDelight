@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:oil_bottle"
+  }
+}

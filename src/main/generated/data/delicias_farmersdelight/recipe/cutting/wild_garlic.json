@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:wild_garlic"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "delicias_farmersdelight:garlic"
+      }
+    },
+    {
+      "item": {
+        "count": 2,
+        "id": "minecraft:light_gray_dye"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "minecraft:lime_dye"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "farmersdelight:tools/knives"
+  }
+}

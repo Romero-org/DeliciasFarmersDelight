@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "delicias_farmersdelight:oil_bottle"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:alioli"
+  }
+}

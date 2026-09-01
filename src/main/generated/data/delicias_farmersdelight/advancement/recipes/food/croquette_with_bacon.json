@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bacon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "farmersdelight:bacon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_egg": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:egg"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "delicias_farmersdelight:croquette_with_bacon"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_bacon",
+      "has_egg"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "delicias_farmersdelight:croquette_with_bacon"
+    ]
+  }
+}

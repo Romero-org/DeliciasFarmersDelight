@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "delicias_farmersdelight:chorizo"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "delicias_farmersdelight:oil_bottle"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:chorizo_tortilla"
+  }
+}

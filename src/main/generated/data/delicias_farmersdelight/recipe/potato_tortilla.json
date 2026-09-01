@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:potato_tortilla_slice"
+    },
+    {
+      "item": "delicias_farmersdelight:potato_tortilla_slice"
+    },
+    {
+      "item": "delicias_farmersdelight:potato_tortilla_slice"
+    },
+    {
+      "item": "delicias_farmersdelight:potato_tortilla_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:potato_tortilla"
+  }
+}

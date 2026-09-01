@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:egg"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_garlic": {
+      "conditions": {
+        "items": [
+          {
+            "items": "delicias_farmersdelight:garlic"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_oil_bottle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "delicias_farmersdelight:oil_bottle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "delicias_farmersdelight:alioli"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_garlic",
+      "has_egg",
+      "has_oil_bottle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "delicias_farmersdelight:alioli"
+    ]
+  }
+}

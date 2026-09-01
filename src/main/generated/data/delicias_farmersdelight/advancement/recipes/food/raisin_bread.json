@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_grape": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#delicias_farmersdelight:grapes"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "delicias_farmersdelight:raisin_bread"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_grape"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "delicias_farmersdelight:raisin_bread"
+    ]
+  }
+}

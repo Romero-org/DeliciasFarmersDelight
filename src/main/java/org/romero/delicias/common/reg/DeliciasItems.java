@@ -31,6 +31,8 @@ public final class DeliciasItems {
 
     public static final Item OIL_BOTTLE = registerItem(DeliciasItemIds.OIL_BOTTLE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.OIL_BOTTLE));
 
+    public static final Item BLOOD_BOTTLE = registerItem(DeliciasItemIds.BLOOD_BOTTLE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.BLOOD_BOTTLE));
+
     public static final Item CALAMARI = registerItem(DeliciasItemIds.CALAMARI, ModItems.foodItem(DeliciasFoodProperties.CALAMARI));
 
     public static final Item RAISINS = registerItem(DeliciasItemIds.RAISINS, ModItems.foodItem(DeliciasFoodProperties.RAISINS));

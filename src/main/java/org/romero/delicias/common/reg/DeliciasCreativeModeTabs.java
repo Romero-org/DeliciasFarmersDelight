@@ -27,6 +27,7 @@ public final class DeliciasCreativeModeTabs {
             output.accept(DeliciasItems.GARLIC);
             output.accept(DeliciasItems.OLIVES);
             output.accept(DeliciasItems.OIL_BOTTLE);
+            output.accept(DeliciasItems.BLOOD_BOTTLE);
             output.accept(DeliciasItems.CALAMARI);
             output.accept(DeliciasItems.RAISINS);
             output.accept(DeliciasItems.RAISIN_BREAD);
