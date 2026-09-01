@@ -1,5 +1,6 @@
 package org.romero.delicias.fabric.datagen.provider;
 
+//? fabric {
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
@@ -21,7 +22,7 @@ import vectorwing.farmersdelight.data.recipe.CookingRecipes;
 
 import java.util.concurrent.CompletableFuture;
 
-public class DeliciasRecipeProvider extends FabricRecipeProvider {
+public final class DeliciasRecipeProvider extends FabricRecipeProvider {
 
     public DeliciasRecipeProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
         super(output, registriesFuture);
@@ -225,3 +226,5 @@ public class DeliciasRecipeProvider extends FabricRecipeProvider {
         //TODO: bocatas: https://app.notion.com/p/Bocatas-3856a24451bd8049900fce306136b13e
     }
 }
+
+//?}
