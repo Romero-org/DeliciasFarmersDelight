@@ -3,9 +3,13 @@ package org.romero.delicias.common.reg;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import org.romero.delicias.common.item.EffectCuringItem;
+import org.romero.delicias.common.item.OliveItem;
+import org.romero.delicias.common.item.WineItem;
 import org.romero.delicias.common.reg.ids.DeliciasBlockItemIds;
 import org.romero.delicias.common.reg.ids.DeliciasItemIds;
 import org.romero.delicias.common.util.BlockItemId;
@@ -27,7 +31,7 @@ public final class DeliciasItems {
 
     public static final Item GARLIC = registerItem(DeliciasBlockItemIds.GARLIC_CROP, createBlockItemWithCustomItemName(DeliciasBlocks.GARLIC), ModItems.foodItem(DeliciasFoodProperties.GARLIC));
 
-    public static final Item OLIVES = registerItem(DeliciasItemIds.OLIVES, ModItems.foodItem(DeliciasFoodProperties.OLIVES));
+    public static final Item OLIVES = registerItem(DeliciasItemIds.OLIVES, OliveItem::new, ModItems.foodItem(DeliciasFoodProperties.OLIVES));
 
     public static final Item OIL_BOTTLE = registerItem(DeliciasItemIds.OIL_BOTTLE, (props) -> new DrinkableItem(props, true, false), ModItems.drinkItem().food(DeliciasFoodProperties.OIL_BOTTLE));
 
@@ -82,6 +86,55 @@ public final class DeliciasItems {
     public static final Item ROSEMARY = registerBlock(DeliciasBlockItemIds.ROSEMARY, DeliciasBlocks.ROSEMARY);
 
     public static final Item ROSE = registerBlock(DeliciasBlockItemIds.ROSE, DeliciasBlocks.ROSE);
+
+    // Jamón
+    public static final Item HAM_SLICE = registerItem(DeliciasItemIds.HAM_SLICE, ModItems.foodItem(DeliciasFoodProperties.HAM_SLICE));
+
+    // Bocatas
+    public static final Item TORTILLA_SANDWICH = registerItem(DeliciasItemIds.TORTILLA_SANDWICH, ModItems.foodItem(DeliciasFoodProperties.TORTILLA_SANDWICH));
+
+    public static final Item HAM_SANDWICH = registerItem(DeliciasItemIds.HAM_SANDWICH, ModItems.foodItem(DeliciasFoodProperties.HAM_SANDWICH));
+
+    public static final Item CALAMARI_SANDWICH = registerItem(DeliciasItemIds.CALAMARI_SANDWICH,
+            (props) -> new EffectCuringItem(props, MobEffects.DIG_SLOWDOWN),
+            ModItems.foodItem(DeliciasFoodProperties.CALAMARI_SANDWICH));
+
+    // Wines (drinkable at full hunger, stack 16, leave the glass bottle)
+    public static final Item RED_WINE = registerItem(DeliciasItemIds.RED_WINE, (props) -> new WineItem(props, false), ModItems.drinkItem().food(DeliciasFoodProperties.WINE));
+
+    public static final Item WHITE_WINE = registerItem(DeliciasItemIds.WHITE_WINE, (props) -> new WineItem(props, false), ModItems.drinkItem().food(DeliciasFoodProperties.WINE));
+
+    public static final Item ROSE_WINE = registerItem(DeliciasItemIds.ROSE_WINE, (props) -> new WineItem(props, false), ModItems.drinkItem().food(DeliciasFoodProperties.WINE));
+
+    public static final Item CIDER = registerItem(DeliciasItemIds.CIDER, (props) -> new WineItem(props, true), ModItems.drinkItem().food(DeliciasFoodProperties.CIDER));
+
+    public static final Item CAVA = registerItem(DeliciasItemIds.CAVA, (props) -> new WineItem(props, false), ModItems.drinkItem().food(DeliciasFoodProperties.WINE));
+
+    // Grape juice buckets, collected from the juice cauldrons
+    public static final Item RED_GRAPE_JUICE_BUCKET = registerItem(DeliciasItemIds.RED_GRAPE_JUICE_BUCKET, new Item.Properties().stacksTo(16));
+
+    public static final Item WHITE_GRAPE_JUICE_BUCKET = registerItem(DeliciasItemIds.WHITE_GRAPE_JUICE_BUCKET, new Item.Properties().stacksTo(16));
+
+    // Blocks with items
+    public static final Item HAM_STAND = registerBlock(DeliciasBlockItemIds.HAM_STAND, DeliciasBlocks.HAM_STAND);
+    public static final Item TRELLIS = registerBlock(DeliciasBlockItemIds.TRELLIS, DeliciasBlocks.TRELLIS);
+    public static final Item WINE_RACK = registerBlock(DeliciasBlockItemIds.WINE_RACK, DeliciasBlocks.WINE_RACK);
+    public static final Item GLASS_CUP = registerBlock(DeliciasBlockItemIds.GLASS_CUP, DeliciasBlocks.GLASS_CUP);
+    public static final Item OLIVE_SACK = registerBlock(DeliciasBlockItemIds.OLIVE_SACK, DeliciasBlocks.OLIVE_SACK);
+    public static final Item GARLIC_CRATE = registerBlock(DeliciasBlockItemIds.GARLIC_CRATE, DeliciasBlocks.GARLIC_CRATE);
+    public static final Item RED_GRAPE_CRATE = registerBlock(DeliciasBlockItemIds.RED_GRAPE_CRATE, DeliciasBlocks.RED_GRAPE_CRATE);
+    public static final Item WHITE_GRAPE_CRATE = registerBlock(DeliciasBlockItemIds.WHITE_GRAPE_CRATE, DeliciasBlocks.WHITE_GRAPE_CRATE);
+    public static final Item OLIVE_LOG = registerBlock(DeliciasBlockItemIds.OLIVE_LOG, DeliciasBlocks.OLIVE_LOG);
+    public static final Item STRIPPED_OLIVE_LOG = registerBlock(DeliciasBlockItemIds.STRIPPED_OLIVE_LOG, DeliciasBlocks.STRIPPED_OLIVE_LOG);
+    public static final Item OLIVE_WOOD = registerBlock(DeliciasBlockItemIds.OLIVE_WOOD, DeliciasBlocks.OLIVE_WOOD);
+    public static final Item STRIPPED_OLIVE_WOOD = registerBlock(DeliciasBlockItemIds.STRIPPED_OLIVE_WOOD, DeliciasBlocks.STRIPPED_OLIVE_WOOD);
+    public static final Item OLIVE_PLANKS = registerBlock(DeliciasBlockItemIds.OLIVE_PLANKS, DeliciasBlocks.OLIVE_PLANKS);
+    public static final Item OLIVE_DOOR = registerBlock(DeliciasBlockItemIds.OLIVE_DOOR, DeliciasBlocks.OLIVE_DOOR);
+    public static final Item OLIVE_TRAPDOOR = registerBlock(DeliciasBlockItemIds.OLIVE_TRAPDOOR, DeliciasBlocks.OLIVE_TRAPDOOR);
+    public static final Item OLIVE_BOOKSHELF = registerBlock(DeliciasBlockItemIds.OLIVE_BOOKSHELF, DeliciasBlocks.OLIVE_BOOKSHELF);
+    public static final Item OLIVE_CABINET = registerBlock(DeliciasBlockItemIds.OLIVE_CABINET, DeliciasBlocks.OLIVE_CABINET);
+    public static final Item OLIVE_LEAVES = registerBlock(DeliciasBlockItemIds.OLIVE_LEAVES, DeliciasBlocks.OLIVE_LEAVES);
+    public static final Item OLIVE_SAPLING = registerBlock(DeliciasBlockItemIds.OLIVE_SAPLING, DeliciasBlocks.OLIVE_SAPLING);
 
     private DeliciasItems() {}
     

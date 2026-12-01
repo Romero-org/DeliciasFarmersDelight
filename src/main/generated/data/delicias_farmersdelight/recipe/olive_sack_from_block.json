@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:olive_sack"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "delicias_farmersdelight:olives"
+  }
+}

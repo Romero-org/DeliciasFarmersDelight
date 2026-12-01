@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    },
+    {
+      "item": "delicias_farmersdelight:garlic"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:garlic_crate"
+  }
+}

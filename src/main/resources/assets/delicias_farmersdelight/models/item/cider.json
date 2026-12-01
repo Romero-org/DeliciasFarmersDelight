@@ -1,0 +1,6 @@
+{
+  "parent": "delicias_farmersdelight:item/wine_bottle",
+  "textures": {
+    "0": "delicias_farmersdelight:item/cider_bottle"
+  }
+}

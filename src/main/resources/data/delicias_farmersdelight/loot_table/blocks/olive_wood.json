@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "delicias_farmersdelight:olive_wood"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:blocks/olive_wood"
+}

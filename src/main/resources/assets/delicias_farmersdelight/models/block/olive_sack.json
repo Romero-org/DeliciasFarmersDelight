@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "delicias_farmersdelight:block/olive_sack_side",
+    "top": "delicias_farmersdelight:block/olive_sack_top",
+    "bottom": "delicias_farmersdelight:block/olive_sack_bottom"
+  }
+}

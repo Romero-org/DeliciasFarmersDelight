@@ -5,6 +5,7 @@ import net.minecraft.Util;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
@@ -35,6 +36,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jetbrains.annotations.Nullable;
+import vectorwing.farmersdelight.common.block.RopeBlock;
 
 import java.util.Map;
 import java.util.function.Function;
@@ -139,7 +141,18 @@ public class GrapeVineBlock extends Block implements BonemealableBlock {
     }
 
     public static boolean isAcceptableNeighbour(BlockGetter blockGetter, BlockPos blockPos, Direction direction) {
-        return MultifaceBlock.canAttachTo(blockGetter, direction, blockPos, blockGetter.getBlockState(blockPos));
+        BlockState neighbour = blockGetter.getBlockState(blockPos);
+        if (neighbour.getBlock() instanceof TrellisBlock && !neighbour.getValue(TrapDoorBlock.OPEN)) {
+            return true;
+        }
+        // Like Farmer's Delight tomatoes, grapes can also grow on ropes, fences and walls
+        if (neighbour.getBlock() instanceof RopeBlock) {
+            return true;
+        }
+        if (neighbour.is(BlockTags.FENCES) || neighbour.is(BlockTags.WALLS)) {
+            return true;
+        }
+        return MultifaceBlock.canAttachTo(blockGetter, direction, blockPos, neighbour);
     }
 
     private BlockState getUpdatedState(BlockState blockState, BlockGetter blockGetter, BlockPos blockPos) {

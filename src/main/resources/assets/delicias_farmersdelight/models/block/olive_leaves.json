@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "delicias_farmersdelight:block/olive_leaves"
+  }
+}

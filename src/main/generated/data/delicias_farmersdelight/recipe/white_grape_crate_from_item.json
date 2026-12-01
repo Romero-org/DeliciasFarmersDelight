@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:white_grapes"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:white_grape_crate"
+  }
+}

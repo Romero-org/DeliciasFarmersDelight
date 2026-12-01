@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:meadow",
+  "features": "delicias_farmersdelight:patch_wild_garlic",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "delicias_farmersdelight:ham_slice"
+    },
+    {
+      "item": "delicias_farmersdelight:oil_bottle"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:ham_sandwich"
+  }
+}

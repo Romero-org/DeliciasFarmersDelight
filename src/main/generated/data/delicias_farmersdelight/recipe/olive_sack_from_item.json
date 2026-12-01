@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    },
+    {
+      "item": "delicias_farmersdelight:olives"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:olive_sack"
+  }
+}

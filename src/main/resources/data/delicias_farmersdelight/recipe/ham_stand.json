@@ -1,0 +1,27 @@
+{
+  "type": "delicias_farmersdelight:keep_shapeless",
+  "category": "misc",
+  "result": {
+    "id": "delicias_farmersdelight:ham_stand",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:planks"
+    },
+    {
+      "tag": "c:planks"
+    },
+    {
+      "tag": "c:planks"
+    },
+    {
+      "item": "farmersdelight:ham"
+    }
+  ],
+  "keep": [
+    {
+      "item": "farmersdelight:ham"
+    }
+  ]
+}

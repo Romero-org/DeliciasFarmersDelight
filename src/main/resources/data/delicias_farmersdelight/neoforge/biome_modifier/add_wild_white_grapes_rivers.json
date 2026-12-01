@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_river",
+  "features": "delicias_farmersdelight:wild_white_grapes",
+  "step": "vegetal_decoration"
+}

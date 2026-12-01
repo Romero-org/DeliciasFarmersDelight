@@ -9,6 +9,10 @@ public final class DeliciasItemTags {
 
     public static final TagKey<Item> GRAPES = create("grapes");
 
+    public static final TagKey<Item> WINES = create("wines");
+
+    public static final TagKey<Item> OLIVE_LOGS = create("olive_logs");
+
     private DeliciasItemTags() {}
 
     private static TagKey<Item> create(String name) {

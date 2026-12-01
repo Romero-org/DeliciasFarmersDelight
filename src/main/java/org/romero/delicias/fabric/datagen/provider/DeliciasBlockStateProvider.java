@@ -36,7 +36,7 @@ public final class DeliciasBlockStateProvider extends FabricModelProvider {
         blockStateModelGenerator.createCrossBlockWithDefaultItem(DeliciasBlocks.ROSEMARY, BlockModelGenerators.TintState.NOT_TINTED);
         generateLonelyFlowerPot(blockStateModelGenerator, DeliciasBlocks.POTTED_ROSEMARY, DeliciasFD.id("block/rosemary_flower_pot"));
         blockStateModelGenerator.createPlant(DeliciasBlocks.ROSE, DeliciasBlocks.POTTED_ROSE, BlockModelGenerators.TintState.NOT_TINTED);
-        blockStateModelGenerator.createCropBlock(DeliciasBlocks.GARLIC, BlockStateProperties.AGE_7, 0, 0, 1, 1, 2, 2, 2, 3);
+        blockStateModelGenerator.createCropBlock(DeliciasBlocks.GARLIC, BlockStateProperties.AGE_3, 0, 1, 2, 3);
         generateGrapeVine(blockStateModelGenerator, DeliciasBlocks.RED_GRAPE_VINE, new TextureMapping()
                         .put(TextureSlot.WALL, DeliciasFD.id("block/grape_vine"))
                         .put(TextureSlot.PLANT, DeliciasFD.id("block/grape_vine_branch")),

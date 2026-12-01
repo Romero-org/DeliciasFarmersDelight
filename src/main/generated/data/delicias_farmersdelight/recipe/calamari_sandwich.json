@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "delicias_farmersdelight:chipirones"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:calamari_sandwich"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:red_grape_juice_bucket"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    [],
+    []
+  ],
+  "result": {
+    "id": "delicias_farmersdelight:red_wine",
+    "count": 2
+  },
+  "experience": 1.0,
+  "fermenting_time": 9600,
+  "temperature": 3
+}

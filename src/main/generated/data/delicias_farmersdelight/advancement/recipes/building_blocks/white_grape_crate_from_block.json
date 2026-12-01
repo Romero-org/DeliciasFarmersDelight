@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "delicias_farmersdelight:white_grape_crate_from_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_grape_crate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "delicias_farmersdelight:white_grape_crate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_white_grape_crate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "delicias_farmersdelight:white_grape_crate_from_block"
+    ]
+  }
+}

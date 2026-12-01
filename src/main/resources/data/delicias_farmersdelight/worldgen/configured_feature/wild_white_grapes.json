@@ -1,0 +1,11 @@
+{
+  "type": "delicias_farmersdelight:wild_grapes",
+  "config": {
+    "to_place": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "delicias_farmersdelight:white_grape_vine"
+      }
+    }
+  }
+}

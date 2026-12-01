@@ -1,0 +1,20 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:white_grape_juice_bucket"
+    },
+    {
+      "item": "minecraft:apple"
+    },
+    [],
+    []
+  ],
+  "result": {
+    "id": "delicias_farmersdelight:cider",
+    "count": 2
+  },
+  "experience": 1.0,
+  "fermenting_time": 9600,
+  "temperature": 3
+}

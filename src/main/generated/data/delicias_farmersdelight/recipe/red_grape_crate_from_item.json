@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    },
+    {
+      "item": "delicias_farmersdelight:red_grapes"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "delicias_farmersdelight:red_grape_crate"
+  }
+}

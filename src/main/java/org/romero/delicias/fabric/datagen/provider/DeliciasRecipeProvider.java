@@ -4,12 +4,16 @@ package org.romero.delicias.fabric.datagen.provider;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.level.ItemLike;
 import org.romero.delicias.DeliciasFD;
 import org.romero.delicias.common.reg.DeliciasItemTags;
 import org.romero.delicias.common.reg.DeliciasItems;
@@ -36,7 +40,8 @@ public final class DeliciasRecipeProvider extends FabricRecipeProvider {
                 .addResultWithChance(Items.LIME_DYE, 0.5f)
                 .save(exporter);
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, DeliciasItems.OIL_BOTTLE)
+        // Olive oil is more efficient from olives than from sunflowers
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, DeliciasItems.OIL_BOTTLE, 2)
                 .requires(Items.GLASS_BOTTLE)
                 .requires(DeliciasItems.OLIVES, 2)
                 .unlockedBy(getHasName(DeliciasItems.OLIVES), has(DeliciasItems.OLIVES))
@@ -55,6 +60,10 @@ public final class DeliciasRecipeProvider extends FabricRecipeProvider {
                         DeliciasItems.RAISINS, 0.35F, 100)
                 .unlockedBy("has_grape", has(DeliciasItemTags.GRAPES))
                 .save(exporter, DeliciasFD.id("raisins_smoking"));
+        SimpleCookingRecipeBuilder.campfireCooking(Ingredient.of(DeliciasItemTags.GRAPES), RecipeCategory.FOOD,
+                        DeliciasItems.RAISINS, 0.35F, 600)
+                .unlockedBy("has_grape", has(DeliciasItemTags.GRAPES))
+                .save(exporter, DeliciasFD.id("raisins_campfire"));
         ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, DeliciasItems.RAISIN_BREAD)
                 .requires(DeliciasItems.RAISINS)
                 .requires(Items.WHEAT, 2)
@@ -223,7 +232,76 @@ public final class DeliciasRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(Items.SUGAR), has(Items.SUGAR))
                 .save(exporter);
 
-        //TODO: bocatas: https://app.notion.com/p/Bocatas-3856a24451bd8049900fce306136b13e
+        // Bocatas. The oil bottle returns the glass bottle and the chipirones return
+        // the bowl automatically through their crafting remainders.
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, DeliciasItems.TORTILLA_SANDWICH)
+                .requires(Items.BREAD)
+                .requires(DeliciasItems.POTATO_TORTILLA_SLICE, 2)
+                .unlockedBy(getHasName(DeliciasItems.POTATO_TORTILLA_SLICE), has(DeliciasItems.POTATO_TORTILLA_SLICE))
+                .save(exporter);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, DeliciasItems.HAM_SANDWICH)
+                .requires(Items.BREAD)
+                .requires(DeliciasItems.HAM_SLICE)
+                .requires(DeliciasItems.OIL_BOTTLE)
+                .unlockedBy(getHasName(DeliciasItems.HAM_SLICE), has(DeliciasItems.HAM_SLICE))
+                .save(exporter);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, DeliciasItems.CALAMARI_SANDWICH)
+                .requires(Items.BREAD)
+                .requires(DeliciasItems.CHIPIRONES)
+                .unlockedBy(getHasName(DeliciasItems.CHIPIRONES), has(DeliciasItems.CHIPIRONES))
+                .save(exporter);
+
+        // Compacted storage blocks
+        nineByOne(DeliciasItems.GARLIC, DeliciasItems.GARLIC_CRATE, exporter);
+        nineByOne(DeliciasItems.OLIVES, DeliciasItems.OLIVE_SACK, exporter);
+        nineByOne(DeliciasItems.RED_GRAPES, DeliciasItems.RED_GRAPE_CRATE, exporter);
+        nineByOne(DeliciasItems.WHITE_GRAPES, DeliciasItems.WHITE_GRAPE_CRATE, exporter);
+
+        // Olive wood set
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, DeliciasItems.OLIVE_PLANKS, 4)
+                .requires(DeliciasItemTags.OLIVE_LOGS)
+                .unlockedBy("has_olive_log", has(DeliciasItemTags.OLIVE_LOGS))
+                .save(exporter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, DeliciasItems.OLIVE_DOOR, 3)
+                .pattern("##").pattern("##").pattern("##")
+                .define('#', DeliciasItems.OLIVE_PLANKS)
+                .unlockedBy(getHasName(DeliciasItems.OLIVE_PLANKS), has(DeliciasItems.OLIVE_PLANKS))
+                .save(exporter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, DeliciasItems.OLIVE_TRAPDOOR, 2)
+                .pattern("###").pattern("###")
+                .define('#', DeliciasItems.OLIVE_PLANKS)
+                .unlockedBy(getHasName(DeliciasItems.OLIVE_PLANKS), has(DeliciasItems.OLIVE_PLANKS))
+                .save(exporter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, DeliciasItems.OLIVE_BOOKSHELF)
+                .pattern("###").pattern("BBB").pattern("###")
+                .define('#', DeliciasItems.OLIVE_PLANKS)
+                .define('B', Items.BOOK)
+                .unlockedBy(getHasName(DeliciasItems.OLIVE_PLANKS), has(DeliciasItems.OLIVE_PLANKS))
+                .save(exporter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, DeliciasItems.OLIVE_CABINET)
+                .pattern("###").pattern("# #").pattern("###")
+                .define('#', DeliciasItems.OLIVE_PLANKS)
+                .unlockedBy(getHasName(DeliciasItems.OLIVE_PLANKS), has(DeliciasItems.OLIVE_PLANKS))
+                .save(exporter);
+
+        // Trellis: the primary way to farm grapes
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, DeliciasItems.TRELLIS, 2)
+                .pattern("# #").pattern("###").pattern("# #")
+                .define('#', ItemTags.PLANKS)
+                .unlockedBy("has_planks", has(ItemTags.PLANKS))
+                .save(exporter);
+    }
+
+    private static void nineByOne(ItemLike item, ItemLike block, RecipeOutput exporter) {
+        String blockName = BuiltInRegistries.ITEM.getKey(block.asItem()).getPath();
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, block, 1)
+                .requires(item, 9)
+                .unlockedBy(getHasName(item), has(item))
+                .save(exporter, DeliciasFD.id(blockName + "_from_item"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, item, 9)
+                .requires(block)
+                .unlockedBy(getHasName(block), has(block))
+                .save(exporter, DeliciasFD.id(blockName + "_from_block"));
     }
 }
 

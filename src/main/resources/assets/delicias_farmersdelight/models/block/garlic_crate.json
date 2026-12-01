@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "delicias_farmersdelight:block/garlic_crate_side",
+    "top": "delicias_farmersdelight:block/garlic_crate_top",
+    "bottom": "delicias_farmersdelight:block/garlic_crate_top"
+  }
+}

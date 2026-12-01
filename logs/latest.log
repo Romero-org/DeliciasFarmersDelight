@@ -1,0 +1,14 @@
+[00:41:27] [main/INFO]: [STDOUT]: register failed (frozen?): java.lang.IllegalStateException: Registry is already frozen (trying to add key ResourceKey[minecraft:recipe_serializer / delicias_farmersdelight:keep_shapeless])
+[00:41:27] [main/INFO]: [STDOUT]: packet encoded bytes: 63
+[00:41:27] [main/INFO]: [STDERR]: java.lang.IllegalStateException: Trying to access unbound value 'ResourceKey[minecraft:recipe_serializer / delicias_farmersdelight:keep_shapeless]' from registry net.minecraft.core.MappedRegistry$1@7717f16c
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.core.Holder$Reference.value(Holder.java:180)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.core.MappedRegistry.byId(MappedRegistry.java:195)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.core.IdMap.byIdOrThrow(IdMap.java:17)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.network.codec.ByteBufCodecs$23.decode(ByteBufCodecs.java:479)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.network.codec.ByteBufCodecs$23.decode(ByteBufCodecs.java:471)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.network.codec.StreamCodec$6.decode(StreamCodec.java:106)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.network.codec.StreamCodec$8.decode(StreamCodec.java:150)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.network.codec.ByteBufCodecs$19.decode(ByteBufCodecs.java:369)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.network.codec.ByteBufCodecs$19.decode(ByteBufCodecs.java:363)
+[00:41:27] [main/INFO]: [STDERR]: 	at net.minecraft.network.codec.StreamCodec$7.decode(StreamCodec.java:130)
+[00:41:27] [main/INFO]: [STDERR]: 	at PacketTest.main(PacketTest.java:41)

@@ -150,7 +150,7 @@ loom.runs.named("server") {
 fabricApi {
     configureDataGeneration {
         outputDirectory = file("$rootDir/src/main/generated")
-        client = true
+        client = false
     }
 }
 

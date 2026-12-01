@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "delicias_farmersdelight:block/ham_stand_0"
+    },
+    "stage=1": {
+      "model": "delicias_farmersdelight:block/ham_stand_1"
+    },
+    "stage=2": {
+      "model": "delicias_farmersdelight:block/ham_stand_2"
+    },
+    "stage=3": {
+      "model": "delicias_farmersdelight:block/ham_stand_3"
+    },
+    "stage=4": {
+      "model": "delicias_farmersdelight:block/ham_stand_4"
+    },
+    "stage=5": {
+      "model": "delicias_farmersdelight:block/ham_stand_5"
+    }
+  }
+}

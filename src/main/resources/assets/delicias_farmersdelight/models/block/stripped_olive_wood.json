@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "delicias_farmersdelight:block/olive_log_stripped_side",
+    "side": "delicias_farmersdelight:block/olive_log_stripped_side"
+  }
+}

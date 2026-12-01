@@ -18,7 +18,23 @@ public class DeliciasFDClient implements ClientModInitializer {
                 DeliciasBlocks.ROSE,
                 DeliciasBlocks.POTTED_ROSE,
                 DeliciasBlocks.RED_GRAPE_VINE,
-                DeliciasBlocks.WHITE_GRAPE_VINE
+                DeliciasBlocks.WHITE_GRAPE_VINE,
+                DeliciasBlocks.HAM_STAND,
+                DeliciasBlocks.TRELLIS,
+                DeliciasBlocks.WINE_RACK,
+                DeliciasBlocks.RED_GRAPE_MUST_CAULDRON,
+                DeliciasBlocks.WHITE_GRAPE_MUST_CAULDRON,
+                DeliciasBlocks.RED_GRAPE_JUICE_CAULDRON,
+                DeliciasBlocks.WHITE_GRAPE_JUICE_CAULDRON,
+                DeliciasBlocks.OLIVE_SAPLING,
+                DeliciasBlocks.OLIVE_DOOR,
+                DeliciasBlocks.OLIVE_TRAPDOOR
+        );
+        Platform.INSTANCE.registerRenderType(RenderType.cutoutMipped(),
+                DeliciasBlocks.OLIVE_LEAVES
+        );
+        Platform.INSTANCE.registerRenderType(RenderType.translucent(),
+                DeliciasBlocks.GLASS_CUP
         );
     }
 }
